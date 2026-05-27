@@ -1,0 +1,54 @@
+===== Lab4 MPI Gaussian Elimination full test =====
+Wed May 27 11:03:26 PM CST 2026
+master_ubss3
+MPICXX=/usr/local/bin/mpicxx
+MPIRUN=/usr/local/bin/mpirun
+----- n=512 p=1 mode=block -----
+N=512, mode=block, proc=1, omp_threads=1, serial_avg=0.018017, mpi_avg=0.018994, speedup=0.948582, max_error=0.000000
+----- n=512 p=1 mode=cyclic -----
+N=512, mode=cyclic, proc=1, omp_threads=1, serial_avg=0.017949, mpi_avg=0.018760, speedup=0.956798, max_error=0.000000
+----- n=512 p=2 mode=block -----
+N=512, mode=block, proc=2, omp_threads=1, serial_avg=0.018312, mpi_avg=0.014779, speedup=1.239100, max_error=0.000000
+----- n=512 p=2 mode=cyclic -----
+N=512, mode=cyclic, proc=2, omp_threads=1, serial_avg=0.018185, mpi_avg=0.012494, speedup=1.455462, max_error=0.000000
+----- n=512 p=4 mode=block -----
+N=512, mode=block, proc=4, omp_threads=1, serial_avg=0.018279, mpi_avg=0.007760, speedup=2.355609, max_error=0.000000
+----- n=512 p=4 mode=cyclic -----
+N=512, mode=cyclic, proc=4, omp_threads=1, serial_avg=0.018247, mpi_avg=0.007423, speedup=2.458043, max_error=0.000000
+----- n=512 p=8 mode=block -----
+N=512, mode=block, proc=8, omp_threads=1, serial_avg=0.019056, mpi_avg=0.006882, speedup=2.768836, max_error=0.000000
+----- n=512 p=8 mode=cyclic -----
+N=512, mode=cyclic, proc=8, omp_threads=1, serial_avg=0.018405, mpi_avg=0.006365, speedup=2.891367, max_error=0.000000
+----- n=1024 p=1 mode=block -----
+N=1024, mode=block, proc=1, omp_threads=1, serial_avg=0.144049, mpi_avg=0.147346, speedup=0.977627, max_error=0.000000
+----- n=1024 p=1 mode=cyclic -----
+N=1024, mode=cyclic, proc=1, omp_threads=1, serial_avg=0.151117, mpi_avg=0.154464, speedup=0.978329, max_error=0.000000
+----- n=1024 p=2 mode=block -----
+N=1024, mode=block, proc=2, omp_threads=1, serial_avg=0.141320, mpi_avg=0.110655, speedup=1.277119, max_error=0.000000
+----- n=1024 p=2 mode=cyclic -----
+N=1024, mode=cyclic, proc=2, omp_threads=1, serial_avg=0.146356, mpi_avg=0.117112, speedup=1.249708, max_error=0.000000
+----- n=1024 p=4 mode=block -----
+N=1024, mode=block, proc=4, omp_threads=1, serial_avg=0.154675, mpi_avg=0.062540, speedup=2.473201, max_error=0.000000
+----- n=1024 p=4 mode=cyclic -----
+N=1024, mode=cyclic, proc=4, omp_threads=1, serial_avg=0.143480, mpi_avg=0.049901, speedup=2.875287, max_error=0.000000
+----- n=1024 p=8 mode=block -----
+N=1024, mode=block, proc=8, omp_threads=1, serial_avg=0.147012, mpi_avg=0.033466, speedup=4.392874, max_error=0.000000
+----- n=1024 p=8 mode=cyclic -----
+N=1024, mode=cyclic, proc=8, omp_threads=1, serial_avg=0.148142, mpi_avg=0.039049, speedup=3.793776, max_error=0.000000
+----- n=2048 p=1 mode=block -----
+N=2048, mode=block, proc=1, omp_threads=1, serial_avg=2.050084, mpi_avg=1.963074, speedup=1.044324, max_error=0.000000
+----- n=2048 p=1 mode=cyclic -----
+N=2048, mode=cyclic, proc=1, omp_threads=1, serial_avg=2.123932, mpi_avg=2.020216, speedup=1.051339, max_error=0.000000
+----- n=2048 p=2 mode=block -----
+N=2048, mode=block, proc=2, omp_threads=1, serial_avg=1.837435, mpi_avg=0.926308, speedup=1.983610, max_error=0.000000
+----- n=2048 p=2 mode=cyclic -----
+N=2048, mode=cyclic, proc=2, omp_threads=1, serial_avg=1.316743, mpi_avg=1.071766, speedup=1.228574, max_error=0.000000
+----- n=2048 p=4 mode=block -----
+N=2048, mode=block, proc=4, omp_threads=1, serial_avg=1.882281, mpi_avg=0.597230, speedup=3.151685, max_error=0.000000
+----- n=2048 p=4 mode=cyclic -----
+N=2048, mode=cyclic, proc=4, omp_threads=1, serial_avg=1.404402, mpi_avg=0.593293, speedup=2.367133, max_error=0.000000
+----- n=2048 p=8 mode=block -----
+N=2048, mode=block, proc=8, omp_threads=1, serial_avg=1.754660, mpi_avg=0.247555, speedup=7.087951, max_error=0.000000
+----- n=2048 p=8 mode=cyclic -----
+N=2048, mode=cyclic, proc=8, omp_threads=1, serial_avg=1.938948, mpi_avg=0.321522, speedup=6.030522, max_error=0.000000
+Wed May 27 11:04:43 PM CST 2026
